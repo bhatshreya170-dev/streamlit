@@ -1,0 +1,31 @@
+SKU_ID,Name,Category,Shelf_Life_Days,Storage_Temp_Min,Storage_Temp_Max,price
+SKU-1001,Strawberries,Fruit,7,0,4,5.0
+SKU-1002,Bananas,Fruit,10,13,15,2.0
+SKU-1003,Blueberries,Fruit,10,0,4,6.0
+SKU-1004,Apples,Fruit,30,0,4,3.0
+SKU-1005,Grapes,Fruit,14,0,2,4.5
+SKU-1006,Oranges,Fruit,21,3,8,2.5
+SKU-1007,Mangoes,Fruit,7,10,13,4.0
+SKU-2001,Spinach,Veg,5,0,2,3.0
+SKU-2002,Lettuce,Veg,7,0,2,2.5
+SKU-2003,Broccoli,Veg,10,0,2,3.5
+SKU-2004,Tomatoes,Veg,7,10,13,2.0
+SKU-2005,Carrots,Veg,21,0,4,1.5
+SKU-2006,Bell Peppers,Veg,10,7,10,3.0
+SKU-2007,Mushrooms,Veg,5,0,4,5.0
+SKU-3001,Fresh Milk,Dairy,10,1,4,4.0
+SKU-3002,Yogurt,Dairy,21,2,6,1.5
+SKU-3003,Cheddar Cheese,Dairy,60,2,6,8.0
+SKU-3004,Butter,Dairy,90,2,6,5.0
+SKU-3005,Cream,Dairy,14,1,4,3.5
+SKU-3006,Cottage Cheese,Dairy,14,2,6,4.0
+SKU-4001,Chicken Breast,Meat,5,0,4,8.0
+SKU-4002,Chicken Wings,Meat,4,0,4,7.0
+SKU-4003,Pork Chops,Meat,5,0,4,9.0
+SKU-4004,Lamb Chops,Meat,5,0,4,15.0
+SKU-4005,Turkey Breast,Meat,5,0,4,12.0
+SKU-5001,Salmon Fillet,Fish,3,0,2,15.0
+SKU-5002,Tuna Steak,Fish,3,0,2,18.0
+SKU-5003,Shrimp,Seafood,2,0,2,20.0
+SKU-5004,Cod Fillet,Fish,3,0,2,12.0
+SKU-5005,Mussels,Seafood,2,0,4,10.0
