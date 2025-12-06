@@ -4,7 +4,7 @@ import google.generativeai as genai
 import time
 
 # Configure Gemini
-API_KEY = os.environ.get("GEMINI_API_KEY", "")
+API_KEY = os.environ.get("GEMINI_API_KEY", "AIzaSyBGj9RcKH-HOFhG3Ke6VMbhkae5T_ITg-w")
 genai.configure(api_key=API_KEY)
 
 class LLMAgent:

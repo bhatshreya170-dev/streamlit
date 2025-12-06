@@ -166,45 +166,6 @@ An intelligent supply chain management system that uses multiple AI agents to pr
 cd your_folder
 
 # Install Python dependencies
-pip install flask flask-cors pandas google-generativeai
-
-# Initialize database (creates SQLite DB with user accounts)
-python init_db.py
-
-# Generate synthetic dataset (50 batches across all stages)
-python generate_synthetic_data.py
-
-# Start Flask API server
-python app.py
-```
-
-Backend will run on `http://localhost:5000`
-
-### **2. Frontend Setup**
-
-```bash
-# Navigate to React app
-cd sample-react
-
-# Install dependencies
-npm install
-
-# Start development server
-npm run dev
-```
-
-Frontend will run on `http://localhost:5173`
-
-### **3. Access the Application**
-
-1. Open browser to `http://localhost:5173`
-2. You'll see the login page
-3. Click any demo account button (or enter credentials manually)
-4. Click **"Start Live Analysis"** to run AI agents on all batches
-5. Click any analyzed batch card to view detailed agent reasoning
-
----
-
 ## 📊 Demo Scenarios
 
 The system includes pre-configured demo batches:

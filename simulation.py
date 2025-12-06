@@ -101,9 +101,15 @@ def get_all_batches():
     # Return all active batches (should be 50 since we removed "Sold" from generation)
     return batches
 
-def analyze_batch(batch_id):
+def run_analysis(batch_input):
     data = load_data()
     
+    batch_id = None
+    if isinstance(batch_input, dict):
+        batch_id = batch_input.get('Batch_ID')
+    else:
+        batch_id = batch_input
+        
     # Find the batch row
     batch_row = data['collection'][data['collection']['Batch_ID'] == batch_id]
     if batch_row.empty:
